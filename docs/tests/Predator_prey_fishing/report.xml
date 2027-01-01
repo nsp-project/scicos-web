@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<report version="scicos4.4.1" date="2027-01-01" time="20:31:0">
+  <diagram>Predator_prey_fishing</diagram>
+  <error status="0"></error>
+  <file name="Predator_prey_fishing2000_1.data" status="0"/>
+  <file name="Predator_prey_fishing_symbolic2_s.data" status="0"/>
+  <file name="Predator_prey_fishing_control_2.data" status="0"/>
+  <file name="Predator_prey_fishing2_s.data" status="0"/>
+  <file name="Predator_prey_fishing_1.data" status="0"/>
+  <file name="Predator_prey_fishing2_1.data" status="0"/>
+  <file name="Predator_prey_fishing_symbolic2000_s.data" status="0"/>
+  <file name="Predator_prey_fishing000_1.data" status="0"/>
+  <file name="Predator_prey_fishing000_2.data" status="0"/>
+  <file name="Predator_prey_fishing_symbolic_s.data" status="0"/>
+  <file name="Predator_prey_fishing_control_1.data" status="0"/>
+  <file name="Predator_prey_fishing_symbolic_1.data" status="0"/>
+  <file name="Predator_prey_fishing_symbolic2000_2.data" status="0"/>
+  <file name="Predator_prey_fishing_s.data" status="0"/>
+  <file name="Predator_prey_fishing_symbolic2_1.data" status="0"/>
+  <file name="Predator_prey_fishing2000_s.data" status="0"/>
+  <file name="Predator_prey_fishing000_s.data" status="0"/>
+  <file name="Predator_prey_fishing2000_2.data" status="0"/>
+  <file name="Predator_prey_fishing_regul_1.data" status="0"/>
+  <file name="Predator_prey_fishing_regul_s.data" status="0"/>
+  <file name="Predator_prey_fishing_control_s.data" status="0"/>
+  <file name="Predator_prey_fishing_symbolic2000_1.data" status="0"/>
+</report>

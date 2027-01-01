@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<report version="scicos4.4.1" date="2027-01-01" time="20:30:13">
+  <diagram>Lorentz</diagram>
+  <error status="0"></error>
+  <file name="Lorentz_1.data" status="0"/>
+  <file name="Lorentz_s.data" status="0"/>
+  <file name="Lorentz_2.data" status="0"/>
+  <file name="Lorentz_Modelica_1.data" status="0"/>
+  <file name="Lorentz_Modelica_s.data" status="0"/>
+  <file name="Lorentz_Modelica_2.data" status="0"/>
+  <file name="Lorentz_Modelica_3.data" status="0"/>
+  <file name="Lorentz_3.data" status="0"/>
+</report>

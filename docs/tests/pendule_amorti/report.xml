@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<report version="scicos4.4.1" date="2027-01-01" time="20:30:49">
+  <diagram>pendule_amorti</diagram>
+  <error status="0"></error>
+  <file name="pendule_amorti_s.data" status="0"/>
+  <file name="pendule_amorti_3.data" status="0"/>
+  <file name="pendule_amorti_1.data" status="0"/>
+  <file name="pendule_amorti_2.data" status="0"/>
+</report>

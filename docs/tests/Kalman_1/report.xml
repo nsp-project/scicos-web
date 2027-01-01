@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<report version="scicos4.4.1" date="2027-01-01" time="20:30:10">
+  <diagram>Kalman_1</diagram>
+  <error status="0"></error>
+  <file name="Kalman_1_3.data" status="0"/>
+  <file name="Kalman_1_2.data" status="0"/>
+  <file name="Kalman_1_1.data" status="0"/>
+  <file name="Kalman_1_s.data" status="0"/>
+</report>

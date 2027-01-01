@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<report version="scicos4.4.1" date="2027-01-01" time="20:30:37">
+  <diagram>OilLevSen</diagram>
+  <error status="0"></error>
+  <file name="OilLevSen_6.data" status="0"/>
+  <file name="OilLevSen_2.data" status="0"/>
+  <file name="OilLevSen_12.data" status="0"/>
+  <file name="OilLevSen_10.data" status="0"/>
+  <file name="OilLevSen_4.data" status="0"/>
+  <file name="OilLevSen_3.data" status="0"/>
+  <file name="OilLevSen_11.data" status="0"/>
+  <file name="OilLevSen_7.data" status="0"/>
+  <file name="OilLevSen_s.data" status="0"/>
+  <file name="OilLevSen_5.data" status="0"/>
+  <file name="OilLevSen_1.data" status="0"/>
+  <file name="OilLevSen_8.data" status="0"/>
+  <file name="OilLevSen_9.data" status="0"/>
+</report>
